@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://ui-avatars.com/api/?name=IEN&background=002147&color=FDB913&size=256&rounded=true&font-size=0.35" alt="IEN PCCOE Logo" width="100" />
+<img src="ien.jpeg" alt="IEN PCCOE Logo" width="100" />
 
 # Innovation & Entrepreneurship Network
 
